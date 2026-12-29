@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ahmad Ainul Yaqin | Portofolio Santri</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Bricolage+Grotesque:wght@700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:#eef4ef;--card:#fff;--ink:#0c211b;--muted:#50665d;--green:#0b5d46;--on:#fff;--line:#d3e0d8;--deep:#062e25;--gold:#e8bd62}
+@media(prefers-color-scheme:dark){:root{--bg:#04140f;--card:#0c241d;--ink:#eef6f1;--muted:#9fb8ad;--green:#74d6b2;--on:#04140f;--line:#1c3b30}}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+img{display:block;max-width:100%;height:auto}a{color:inherit}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+h1,h2,h3{font-family:'Bricolage Grotesque','Plus Jakarta Sans',sans-serif}
+h1{font-size:clamp(3rem,13vw,5.6rem);line-height:.95;letter-spacing:-.04em;margin-bottom:16px}
+h2{font-size:clamp(1.9rem,7vw,3rem);letter-spacing:-.03em;line-height:1.1;margin-bottom:24px}h3{font-size:1.15rem;line-height:1.3}
+p{color:var(--muted)}
+.top{position:sticky;top:10px;z-index:10;width:max-content;max-width:94%;margin:10px auto;padding:6px;background:#062e25e6;backdrop-filter:blur(10px);border:1px solid #ffffff26;border-radius:999px}
+.top b{display:none}.top div{display:flex;gap:2px;overflow-x:auto}.top a{color:#eef6f1;text-decoration:none;font-size:.8rem;font-weight:600;padding:6px 10px;border-radius:999px;white-space:nowrap}.top a:hover{background:var(--gold);color:#062e25}
+section,footer{padding:64px 5%;max-width:1080px;margin:auto;scroll-margin-top:70px}
+.profil{margin-top:-64px;max-width:none;padding:0 0 56px;background:var(--deep);color:#f4f8f5;border-radius:0 0 40px 40px;overflow:hidden;display:grid}
+.profil p{color:#cfe2d9}
+.potret img{width:100%;height:78svh;object-fit:cover;object-position:50% 25%;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.isi{position:relative;margin-top:-18svh;padding:0 6%}
+.arab{font-family:'Amiri',serif;font-size:1.6rem;color:var(--gold)}
+.isi>p{margin-bottom:12px;max-width:36em}
+dl{margin:24px 0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#ffffff1f;border-block:1px solid #ffffff1f}
+dl div{background:var(--deep);padding:12px 8px 12px 0}dt{color:var(--gold);font-size:.8rem}dd{font-weight:600;line-height:1.4}
+.aksi{display:flex;flex-wrap:wrap;gap:10px}.btn{padding:12px 24px;border-radius:999px;background:var(--gold);color:#062e25;text-decoration:none;font-weight:800;border:2px solid var(--gold)}.btn.alt{background:none;color:var(--gold)}
+.awards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.awards article{position:relative;border-radius:28px;overflow:hidden;background:var(--deep)}
+.awards img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.awards article div{position:absolute;inset:auto 0 0;padding:56px 20px 18px;background:linear-gradient(transparent,#031a14f2 55%);color:#fff}.awards p{color:#d5e6de;font-size:.88rem}
+.langkah{list-style:none;counter-reset:l;border-left:2px solid var(--green);margin-left:16px}
+.langkah li{counter-increment:l;position:relative;padding:0 0 28px 32px}
+.langkah li::before{content:counter(l);position:absolute;left:-17px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:var(--on);font-weight:800}
+.kategori{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(min-width:760px){.kategori{grid-template-columns:repeat(3,1fr)}.profil{grid-template-columns:1fr 1.1fr;align-items:center;min-height:100vh}.potret img{height:100vh;-webkit-mask-image:linear-gradient(90deg,#000 65%,transparent);mask-image:linear-gradient(90deg,#000 65%,transparent)}.isi{margin:0;padding:80px 8% 0 4%}}
+.kartu{position:relative;aspect-ratio:3/4;border-radius:24px;overflow:hidden;text-decoration:none;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background:var(--deep)}
+.kartu img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}.kartu:hover img{transform:scale(1.06)}
+.kartu::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,#031a14f0)}
+.kartu strong,.kartu span{position:relative;z-index:1;padding:0 14px;line-height:1.3}.kartu span{font-size:.78rem;color:var(--gold);padding-block:4px 14px}
+blockquote{font-size:clamp(1.3rem,5vw,1.8rem);line-height:1.5;border-left:4px solid var(--gold);padding-left:20px;max-width:30em}
+footer{text-align:center;border-top:1px solid var(--line)}footer p{margin:10px 0 18px}footer .btn{display:inline-block}
+.halaman{display:none;min-height:100vh;padding-top:24px}.halaman:target{display:block}
+body:has(.halaman:target)>section:not(.halaman),body:has(.halaman:target)>footer{display:none}
+.kembali{display:inline-block;color:var(--green);font-weight:700;text-decoration:none;margin-bottom:16px}.halaman h2{margin-bottom:0}
+.pilih{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0 24px}.pilih a{font-size:.8rem;padding:6px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;background:var(--card)}.pilih a[aria-current]{background:var(--green);color:var(--on)}
+.album{columns:2 150px;column-gap:10px}.album figure{break-inside:avoid;margin-bottom:10px;background:var(--card);border-radius:20px;overflow:hidden}.album img{width:100%}figcaption{padding:10px 12px;font-size:.82rem;color:var(--muted)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.kartu img{transition:none}}
+</style><style>
+:root{color-scheme:dark;--bg:#062e25;--card:#0c3d31;--ink:#f4f8f5;--muted:#cfe2d9;--green:#e8bd62;--on:#062e25;--line:#ffffff24;--deep:#062e25}
+.sampul{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center;transition:transform .9s cubic-bezier(.7,0,.2,1),visibility .9s}
+.sampul.tutup{transform:translateY(-100%);visibility:hidden}.sampul>*{animation:naik .9s both}
+.sampul img{width:min(60vw,240px);aspect-ratio:3/4;max-height:44vh;object-fit:cover;border-radius:999px 999px 24px 24px;border:3px solid #e8bd62;animation:naik .9s both,apung 4s 1s ease-in-out infinite}
+.sampul h2{margin:0;animation-delay:.2s}.sampul .btn{font:800 1rem 'Plus Jakarta Sans',sans-serif;cursor:pointer;animation:naik .9s .4s both,denyut 2s 1.4s infinite}
+body.kunci{overflow:hidden}
+@keyframes naik{from{opacity:0;transform:translateY(30px)}}@keyframes apung{50%{transform:translateY(-10px)}}@keyframes denyut{0%{box-shadow:0 0 0 0 #e8bd6288}100%{box-shadow:0 0 0 18px #e8bd6200}}
+.muncul{opacity:0;transform:translateY(32px);transition:opacity .7s,transform .7s}.muncul.tampak{opacity:1;transform:none}
+.kategori{gap:34px 14px;padding-top:12px}
+.kartu{aspect-ratio:5/4;overflow:visible;background:#a87d2c;border-radius:4px 16px 16px 16px;perspective:600px}
+.kartu::before{content:"";position:absolute;left:0;bottom:100%;width:45%;height:14px;background:#a87d2c;border-radius:12px 12px 0 0}
+.kartu img{inset:8px 10px auto;width:calc(100% - 20px);height:60%;border-radius:8px;transform:rotate(-3deg)}.kartu:hover img{transform:translateY(-10px) rotate(2deg)}
+.kartu::after{inset:38% 0 0;background:#e8bd62;border-radius:14px;transform-origin:bottom;transition:transform .35s}
+.kartu strong,.kartu span{color:#062e25;font-size:.85rem}.kartu span{font-size:.75rem}
+.kartu.buka::after{transform:rotateX(-35deg)}.kartu.buka img{transform:translateY(-28px) scale(1.05)}
+.halaman:target{animation:naik .5s both}.halaman:target figure{animation:lembar .6s both}
+.halaman figure:nth-child(2){animation-delay:.12s}.halaman figure:nth-child(3){animation-delay:.24s}.halaman figure:nth-child(4){animation-delay:.36s}
+@keyframes lembar{from{opacity:0;transform:translateY(50px) rotate(-6deg) scale(.85)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style><style>
+.profil dl{display:block;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 18px}
+.profil dl div{display:grid;grid-template-columns:7.5rem 1fr;gap:14px;align-items:baseline;background:none;padding:14px 0;border-bottom:1px solid var(--line)}
+.profil dl div:last-child{border:0}.profil dt{font-size:.82rem;line-height:1.4}.profil dd{text-align:left;font-size:.92rem}
+</style><style>
+#capaian h2{margin-bottom:24px}
+#capaian .awards{gap:20px}
+#capaian article{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;animation:naik .6s both}
+#capaian article:nth-child(2){animation-delay:.15s}#capaian article:nth-child(3){animation-delay:.3s}
+#capaian img{height:auto;min-height:0;aspect-ratio:4/3;object-fit:cover}
+#capaian article div{position:static;background:none;padding:16px 18px 20px}
+#capaian h3{color:var(--green);margin-bottom:6px}
+</style><style>
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:10px;padding:12px 18px 12px 14px;border-radius:999px;background:#25d366;color:#052e16;font-weight:800;font-size:.9rem;text-decoration:none;box-shadow:0 10px 30px #0007;animation:melayang 3s ease-in-out infinite}
+.wa svg{width:28px;height:28px}@keyframes melayang{50%{transform:translateY(-7px)}}
+body{padding-bottom:80px}
+</style></head><body><div class="sampul" id="sampul"><div class="arab" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</div><img alt=""><h2>Jejak Santri</h2><p>Ahmad Ainul Yaqin</p><button class="btn" type="button">Buka portofolio</button></div>
+<nav class="top"><b>Ahmad Ainul Yaqin</b><div><a href="#profil">Profil</a><a href="#capaian">Prestasi</a><a href="#perjalanan">Perjalanan</a><a href="#galeri">Galeri</a><a href="#kontak">Penutup</a></div></nav>
+<section id="profil" class="profil"><div class="potret"><img class="foto-profil" src="foto-01.jpg" width="901" height="1600" alt="Ahmad Ainul Yaqin sedang mengaji"></div><div class="isi"><div class="arab" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</div><h1>Ahmad Ainul Yaqin</h1><p>Perkenalkan, nama saya Ahmad Ainul Yaqin. Saya berasal dari Cilacap, Jawa Tengah.</p><p>Saya mengajar di Majlis Qur’aniyyah (tajwid kelas 6) di Pondok Assalam, dan posisi saya di Hadroh Pondok Assalam adalah sebagai vokal.</p><p>Soal cita-cita, menurut saya tidak ada cita-cita yang lebih tinggi selain menjadi lebih baik dari diri kita yang kemarin/dahulu. Introspeksi, evaluasi, lalu buktikan dengan tindakan, bukan ucapan.</p><dl><div><dt>Pondok</dt><dd>Assalam, Fathul Ulum</dd></div><div><dt>Asal</dt><dd>Cilacap, Jawa Tengah</dd></div><div><dt>Mengajar</dt><dd>Tajwid kelas 6, Majlis Qur’aniyyah</dd></div><div><dt>Hadroh</dt><dd>Vokal</dd></div><div><dt>Nilai yang dipegang</dt><dd>Ilmu, adab, doa</dd></div></dl><div class="aksi"><a class="btn" href="#capaian">Lihat prestasi</a></div></div></section>
+
+<section id="capaian" class="halaman"><a class="kembali" href="#profil">‹ Kembali ke profil</a><h2>Prestasi dan momen penting</h2><div class="awards"><article><img src="foto-02.webp" width="1100" height="733" alt="Juara III Hadroh, Pekan Seni dan Olahraga 1445 H" loading="lazy"><div><h3>Juara III Hadroh</h3><p>Pekan Seni dan Olahraga Pondok As Salam, Tasyakuran Akhir Tahun 1445 H.</p></div></article><article><img src="foto-03.webp" width="733" height="1100" alt="Penyerahan piagam Haflah Khotmil Qur’an" loading="lazy"><div><h3>Haflah Khotmil Qur’an</h3><p>Momen penyerahan piagam di atas panggung.</p></div></article><article><img src="foto-04.webp" width="957" height="576" alt="Prosesi Haflah Khotmil Qur’an" loading="lazy"><div><h3>Prosesi Khotmil Qur’an</h3><p>Rangkaian acara Haflah Khotmil Qur’an bersama para santri.</p></div></article></div></section>
+<section id="perjalanan"><h2>Perjalanan di pesantren</h2><ol class="langkah"><li><h3>Mengenal lingkungan</h3><p>Membiasakan diri dengan kegiatan harian serta belajar disiplin dan mandiri.</p></li><li><h3>Menguatkan ilmu dan ukhuwah</h3><p>Menjaga semangat belajar Al-Qur’an dan saling mengingatkan dalam kebaikan.</p></li><li><h3>Menjaga amanah ilmu</h3><p>Berusaha mengamalkan ilmu dan memperbaiki akhlak setiap hari.</p></li></ol></section>
+<section id="galeri"><h2>Galeri kegiatan</h2><div class="kategori"><a class="kartu" href="#mengaji"><img src="foto-05.jpg" alt="" width="400" height="300"><strong>Mengaji & Majelis</strong><span>3 foto</span></a><a class="kartu" href="#prestasi"><img src="foto-06.jpg" alt="" width="400" height="300"><strong>Prestasi & Khotmil Qur’an</strong><span>3 foto</span></a><a class="kartu" href="#tasyakuran"><img src="foto-07.jpg" alt="" width="400" height="300"><strong>Tasyakuran Akhir Tahun</strong><span>4 foto</span></a><a class="kartu" href="#upacara"><img src="foto-08.jpg" alt="" width="400" height="300"><strong>Upacara & Kemerdekaan</strong><span>2 foto</span></a><a class="kartu" href="#kebersamaan"><img src="foto-09.jpg" alt="" width="400" height="300"><strong>Kebersamaan & Olahraga</strong><span>3 foto</span></a><a class="kartu" href="#makan-bersama"><img src="foto-10.jpg" alt="" width="400" height="300"><strong>Makan Bersama</strong><span>3 foto</span></a></div></section>
+<section id="mengaji" class="halaman">
+<a class="kembali" href="#galeri">‹ Semua kategori</a>
+<div class="section-title"><h2>Mengaji & Majelis</h2><p>3 foto</p></div>
+<nav class="pilih" aria-label="Kategori"><a href="#mengaji" aria-current=page>Mengaji & Majelis</a><a href="#prestasi">Prestasi & Khotmil Qur’an</a><a href="#tasyakuran">Tasyakuran Akhir Tahun</a><a href="#upacara">Upacara & Kemerdekaan</a><a href="#kebersamaan">Kebersamaan & Olahraga</a><a href="#makan-bersama">Makan Bersama</a></nav>
+<div class="album"><figure><img src="foto-11.jpg" width="1280" height="960" alt="Mengaji Al-Qur’an bersama" loading="lazy"><figcaption>Mengaji Al-Qur’an bersama</figcaption></figure><figure><img src="foto-12.jpg" width="1224" height="686" alt="Melantunkan bacaan bersama" loading="lazy"><figcaption>Melantunkan bacaan bersama</figcaption></figure><figure><img src="foto-13.jpg" width="1080" height="608" alt="Membaca bersama di halaman pondok" loading="lazy"><figcaption>Membaca bersama di halaman pondok</figcaption></figure></div>
+</section><section id="prestasi" class="halaman">
+<a class="kembali" href="#galeri">‹ Semua kategori</a>
+<div class="section-title"><h2>Prestasi & Khotmil Qur’an</h2><p>3 foto</p></div>
+<nav class="pilih" aria-label="Kategori"><a href="#mengaji">Mengaji & Majelis</a><a href="#prestasi" aria-current=page>Prestasi & Khotmil Qur’an</a><a href="#tasyakuran">Tasyakuran Akhir Tahun</a><a href="#upacara">Upacara & Kemerdekaan</a><a href="#kebersamaan">Kebersamaan & Olahraga</a><a href="#makan-bersama">Makan Bersama</a></nav>
+<div class="album"><figure><img src="foto-02.webp" width="1100" height="733" alt="Juara III Hadroh, Pekan Seni dan Olahraga 1445 H" loading="lazy"><figcaption>Juara III Hadroh, Pekan Seni dan Olahraga 1445 H</figcaption></figure><figure><img src="foto-03.webp" width="733" height="1100" alt="Penyerahan piagam Haflah Khotmil Qur’an" loading="lazy"><figcaption>Penyerahan piagam Haflah Khotmil Qur’an</figcaption></figure><figure><img src="foto-04.webp" width="957" height="576" alt="Prosesi Haflah Khotmil Qur’an" loading="lazy"><figcaption>Prosesi Haflah Khotmil Qur’an</figcaption></figure></div>
+</section><section id="tasyakuran" class="halaman">
+<a class="kembali" href="#galeri">‹ Semua kategori</a>
+<div class="section-title"><h2>Tasyakuran Akhir Tahun</h2><p>4 foto</p></div>
+<nav class="pilih" aria-label="Kategori"><a href="#mengaji">Mengaji & Majelis</a><a href="#prestasi">Prestasi & Khotmil Qur’an</a><a href="#tasyakuran" aria-current=page>Tasyakuran Akhir Tahun</a><a href="#upacara">Upacara & Kemerdekaan</a><a href="#kebersamaan">Kebersamaan & Olahraga</a><a href="#makan-bersama">Makan Bersama</a></nav>
+<div class="album"><figure><img src="foto-14.webp" width="1100" height="1100" alt="Foto bersama berbaju putih" loading="lazy"><figcaption>Foto bersama berbaju putih</figcaption></figure><figure><img src="foto-15.webp" width="1100" height="1100" alt="Kebersamaan satu angkatan" loading="lazy"><figcaption>Kebersamaan satu angkatan</figcaption></figure><figure><img src="foto-16.webp" width="1100" height="1100" alt="Gaya bebas di panggung" loading="lazy"><figcaption>Gaya bebas di panggung</figcaption></figure><figure><img src="foto-17.webp" width="1100" height="1100" alt="Tawa bersama sahabat" loading="lazy"><figcaption>Tawa bersama sahabat</figcaption></figure></div>
+</section><section id="upacara" class="halaman">
+<a class="kembali" href="#galeri">‹ Semua kategori</a>
+<div class="section-title"><h2>Upacara & Kemerdekaan</h2><p>2 foto</p></div>
+<nav class="pilih" aria-label="Kategori"><a href="#mengaji">Mengaji & Majelis</a><a href="#prestasi">Prestasi & Khotmil Qur’an</a><a href="#tasyakuran">Tasyakuran Akhir Tahun</a><a href="#upacara" aria-current=page>Upacara & Kemerdekaan</a><a href="#kebersamaan">Kebersamaan & Olahraga</a><a href="#makan-bersama">Makan Bersama</a></nav>
+<div class="album"><figure><img src="foto-18.webp" width="1100" height="1100" alt="Upacara bersama para santri" loading="lazy"><figcaption>Upacara bersama para santri</figcaption></figure><figure><img src="foto-19.webp" width="1080" height="608" alt="Merayakan Kemerdekaan" loading="lazy"><figcaption>Merayakan Kemerdekaan</figcaption></figure></div>
+</section><section id="kebersamaan" class="halaman">
+<a class="kembali" href="#galeri">‹ Semua kategori</a>
+<div class="section-title"><h2>Kebersamaan & Olahraga</h2><p>3 foto</p></div>
+<nav class="pilih" aria-label="Kategori"><a href="#mengaji">Mengaji & Majelis</a><a href="#prestasi">Prestasi & Khotmil Qur’an</a><a href="#tasyakuran">Tasyakuran Akhir Tahun</a><a href="#upacara">Upacara & Kemerdekaan</a><a href="#kebersamaan" aria-current=page>Kebersamaan & Olahraga</a><a href="#makan-bersama">Makan Bersama</a></nav>
+<div class="album"><figure><img src="foto-20.webp" width="960" height="1280" alt="Berkumpul bersama" loading="lazy"><figcaption>Berkumpul bersama</figcaption></figure><figure><img src="foto-21.webp" width="1050" height="1400" alt="Satu kamar, banyak cerita" loading="lazy"><figcaption>Satu kamar, banyak cerita</figcaption></figure><figure><img src="foto-22.webp" width="960" height="1280" alt="Olahraga bareng" loading="lazy"><figcaption>Olahraga bareng</figcaption></figure></div>
+</section><section id="makan-bersama" class="halaman">
+<a class="kembali" href="#galeri">‹ Semua kategori</a>
+<div class="section-title"><h2>Makan Bersama</h2><p>3 foto</p></div>
+<nav class="pilih" aria-label="Kategori"><a href="#mengaji">Mengaji & Majelis</a><a href="#prestasi">Prestasi & Khotmil Qur’an</a><a href="#tasyakuran">Tasyakuran Akhir Tahun</a><a href="#upacara">Upacara & Kemerdekaan</a><a href="#kebersamaan">Kebersamaan & Olahraga</a><a href="#makan-bersama" aria-current=page>Makan Bersama</a></nav>
+<div class="album"><figure><img src="foto-23.webp" width="790" height="1400" alt="Menyiapkan sate bersama" loading="lazy"><figcaption>Menyiapkan sate bersama</figcaption></figure><figure><img src="foto-24.webp" width="721" height="1280" alt="Makan sate beralas kertas" loading="lazy"><figcaption>Makan sate beralas kertas</figcaption></figure><figure><img src="foto-25.webp" width="721" height="1280" alt="Makan bersama di malam hari" loading="lazy"><figcaption>Makan bersama di malam hari</figcaption></figure></div>
+</section>
+<section id="pesan"><blockquote>Seseorang mungkin bisa melupakan apa yang pernah diajarkan di kelas, tetapi tidak akan melupakan kehangatan persaudaraan di asrama.</blockquote></section>
+<footer id="kontak"><h2>Penutup</h2><blockquote style="margin:0 auto 24px;border:0;padding:0;font-family:Amiri,serif;color:#e8bd62">“Suatu hari kita akan merindukan antrean panjang, suara bel yang membangunkan, dan teguran ustaz. Hal yang dulu terasa berat ternyata diam-diam sedang membentuk kita menjadi pribadi yang lebih kuat.”</blockquote><p>Terima kasih sudah singgah dan mengenal perjalanan saya. Semoga kita senantiasa diberi ilmu yang bermanfaat, akhlak yang baik, dan kesempatan untuk menjadi lebih baik dari hari kemarin.</p><p>Mohon maaf atas segala kekurangan. Wassalamu’alaikum warahmatullahi wabarakatuh.</p><p>© 2026 Ahmad Ainul Yaqin</p></footer>
+<script>
+(()=>{const c=document.getElementById('sampul'),b=document.body,diam=matchMedia('(prefers-reduced-motion:reduce)').matches;
+c.querySelector('img').src=document.querySelector('.potret img').src;b.classList.add('kunci');
+c.querySelector('button').onclick=()=>{c.classList.add('tutup');b.classList.remove('kunci')};
+if('IntersectionObserver' in window){const o=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('tampak');o.unobserve(e.target)}}));
+document.querySelectorAll('section:not(.halaman):not(.profil)>*,footer>*').forEach(x=>{x.classList.add('muncul');o.observe(x)})}
+document.querySelectorAll('.kartu').forEach(k=>k.addEventListener('click',e=>{if(diam)return;e.preventDefault();k.classList.add('buka');setTimeout(()=>{location.hash=k.getAttribute('href');k.classList.remove('buka')},400)}))})();
+</script><a class="wa" href="https://wa.me/6285655637537" target="_blank" rel="noopener" aria-label="Chat WhatsApp Ahmad Ainul Yaqin"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path fill="currentColor" d="M8.6 7.8c.3-.6 1.200-.7 1.500-.1l.9 2-.8 1.100c.8 1.600 1.900 2.700 3.500 3.400l1-1 2 1c.1 1.200-1 2.100-2.200 2-3.600-.4-6.600-3.500-6.900-6.600 0-.7.5-1.400 1-1.800z"/></svg>Chat WA</a><style>
+.album img,#capaian img,.potret img{cursor:zoom-in}
+dialog.zoom{border:0;padding:0;width:100%;height:100%;max-width:100%;max-height:100%;background:#021510f5}
+dialog.zoom[open]{display:grid;place-items:center;animation:naik .3s both}
+.zoom img{max-width:96vw;max-height:86vh;width:auto;height:auto;border-radius:12px;cursor:zoom-out}
+.zoom button{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));right:14px;width:44px;height:44px;border-radius:50%;border:0;background:#e8bd62;color:#062e25;font-size:1.5rem;cursor:pointer}
+</style>
+<dialog class="zoom" aria-label="Foto diperbesar"><button type="button" aria-label="Tutup">×</button><img alt=""></dialog>
+<script>
+(()=>{const d=document.querySelector('dialog.zoom'),z=d.querySelector('img');
+const foto=document.querySelectorAll('.album img,#capaian img,.potret img');
+const buka=i=>{z.src=i.src;z.alt=i.alt;d.showModal()};
+foto.forEach(i=>{i.tabIndex=0;i.onclick=()=>buka(i);i.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();buka(i)}}});
+d.onclick=()=>d.close()})();
+</script></body></html>
